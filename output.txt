@@ -1,0 +1,48 @@
+STUDY-TIME STATISTICS
+---------------------
+Study hours: [1.0, 1.5, 2.0, 2.5, 3.0, 3.5, 4.0, 5.0]
+Quiz marks: [42, 48, 55, 62, 68, 74, 81, 88]
+Mean study hours: 2.8125
+Median study hours: 2.7500
+Population variance (ddof=0): 1.5586
+Sample variance (ddof=1): 1.7812
+Population standard deviation: 1.2484
+Sample standard deviation: 1.3346
+
+VECTOR CALCULATIONS
+-------------------
+Vector A: [1, 2, 3]
+Vector B: [4, 5, 6]
+Dot product: 32
+Covariance (population): 18.6406
+Correlation: 0.9950
+
+OUTLIER TEST
+------------
+Original mean: 2.8125
+Outlier mean: 5.3125
+Original median: 2.7500
+Outlier median: 2.7500
+Original population variance: 1.5586
+Outlier population variance: 56.2461
+
+CONSTANT VECTOR TEST
+--------------------
+Constant vector: [5.0, 5.0, 5.0, 5.0, 5.0, 5.0, 5.0, 5.0]
+Standard deviation: 0.0000
+Correlation with quiz marks: None
+Handled safely: correlation is undefined when one vector has zero variance.
+
+GRADIENT DESCENT
+----------------
+Learning rate 0.01: final MSE = 0.00998055, weight = 0.994956, bias = 0.000000
+Learning rate 0.1: final MSE = 0.00998054, weight = 0.994997, bias = -0.000000
+
+Loss plot saved to: loss_vs_iteration.png
+
+OBSERVATIONS
+------------
+1. The outlier increases the mean and variance much more than the median.
+2. A constant vector has zero standard deviation, so its correlation is undefined.
+3. The learning-rate comparison shows how quickly each setting reduces MSE.
+4. Correlation describes association in this sample; it does not prove causation.
